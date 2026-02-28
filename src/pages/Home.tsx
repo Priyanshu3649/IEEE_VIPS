@@ -8,7 +8,6 @@ const Hero = () => {
   const [currentImage, setCurrentImage] = useState(0);
   const images = [
     '/assets/hero/1.jpg',
-    '/assets/hero/2.png',
     '/assets/hero/3.jpg',
     '/assets/hero/4.jpeg',
     '/assets/hero/5.jpeg'

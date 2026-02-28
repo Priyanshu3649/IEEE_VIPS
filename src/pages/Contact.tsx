@@ -38,7 +38,7 @@ export default function Contact() {
                   <input 
                     type="text" 
                     className="w-full px-4 py-3 rounded-md bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 focus:border-ieee-blue outline-none transition-colors"
-                    placeholder="John Doe"
+                    placeholder="Enter your name"
                   />
                 </div>
                 <div>
@@ -46,7 +46,7 @@ export default function Contact() {
                   <input 
                     type="email" 
                     className="w-full px-4 py-3 rounded-md bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 focus:border-ieee-blue outline-none transition-colors"
-                    placeholder="john@example.com"
+                    placeholder="Enter your email address"
                   />
                 </div>
                 <div>
@@ -54,7 +54,7 @@ export default function Contact() {
                   <textarea 
                     rows={4}
                     className="w-full px-4 py-3 rounded-md bg-black/5 dark:bg-white/5 border border-black/10 dark:border-white/10 focus:border-ieee-blue outline-none transition-colors"
-                    placeholder="How can we help you?"
+                    placeholder="Type your message here..."
                   ></textarea>
                 </div>
                 <button className="btn-primary w-full">Send Message</button>
