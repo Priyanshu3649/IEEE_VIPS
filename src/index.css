@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-ieee-blue: #00629B;
+  --color-ieee-blue-light: #00AEEF;
+  --color-ieee-accent: #FFC72C;
+  --color-bg-dark: #0B1E3C;
+  --color-bg-light: #F5F7FA;
+  --color-text-dark: #111111;
+  --color-text-light: #FFFFFF;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", sans-serif;
+}
+
+@layer base {
+  :root {
+    --background: #F5F7FA;
+    --foreground: #111111;
+  }
+
+  .dark {
+    --background: #0B1E3C;
+    --foreground: #FFFFFF;
+  }
+
+  body {
+    @apply bg-[var(--background)] text-[var(--foreground)] font-sans transition-colors duration-300;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display font-semibold tracking-tight;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-ieee-blue hover:bg-ieee-blue/90 transition-all duration-200 shadow-sm;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-ieee-blue text-base font-medium rounded-md text-ieee-blue bg-transparent hover:bg-ieee-blue/10 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white dark:bg-white/5 border border-black/5 dark:border-white/10 rounded-2xl p-8 shadow-sm hover:shadow-md transition-all duration-300;
+  }
+}
+
