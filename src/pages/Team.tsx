@@ -97,7 +97,7 @@ const teamData: TeamMember[] = [
   },
   {
     name: "Dhruv Gupta",
-    designation: "Event Head",
+    designation: "Management Head",
     class: "CSE-B",
     year: "2nd",
     linkedin: "https://www.linkedin.com/in/dhruvg308/",
@@ -235,7 +235,7 @@ export default function Team() {
         {/* Branch Counselor Section */}
         <section className="section-container py-24">
           <div className="flex flex-col items-center mb-16">
-            <h2 className="text-3xl font-display font-bold mb-4">Branch Counselor</h2>
+            <h2 className="text-3xl font-display font-bold mb-4">Branch Counselors</h2>
             <div className="w-12 h-1 bg-ieee-blue rounded-full"></div>
           </div>
           <div className="max-w-5xl mx-auto">
